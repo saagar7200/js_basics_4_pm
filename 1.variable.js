@@ -6,7 +6,7 @@
 //* variable declaration methods
 //? var
 var a = "Hello world"; // variable declaration + initialization
-console.log(a);
+// console.log(a);
 
 a = 1234; //? re-assignment
 console.log(a); //
