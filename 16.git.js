@@ -25,6 +25,7 @@
 // changes            ->  ready state  -> commit
 
 //* git add <file_path>
+//* git add .  -> stage all changes
 //* git commit -m "<commit_message>"
 
 //* git status
