@@ -35,11 +35,11 @@
 
 //? branch
 //* git branch
-//* git branch <branch_name>   // create new branch
-//* git switch <branch_name>   // switch between branches
-//* git switch -c <branch_name>   // create & switch to new branch
-//* git branch -d <branch_name> //
-//* git branch -D <branch_name> //
+//* git branch <branch_name>        // create new branch
+//* git switch <branch_name>        && git checkout <branch_name>       // switch between branches
+//* git switch -c <branch_name>     && git checkout -b <branch_name>     // create & switch to new branch
+//* git branch -d <branch_name>     //
+//* git branch -D <branch_name>     //
 
 //? merge
 // target branch
