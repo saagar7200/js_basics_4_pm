@@ -71,4 +71,6 @@
 //* git pull origin <branch_name>  =>  [fetch + merge]
 //* git fetch <branch_name>
 
-//*
+//? difference
+//* git log branch_a..branch_b  -> commit difference
+//* git diff branch_a..branch_b -> code diff
