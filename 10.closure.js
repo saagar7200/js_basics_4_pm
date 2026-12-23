@@ -75,11 +75,11 @@ const add = (factor) => {
 
 // note: const add1 = (factor) => (num) => factor + num;
 
-const add10 = add(10);
-const add100 = add(100);
-console.log(add10(10));
-console.log(add10(5));
-console.log(add100(5));
+// const add10 = add(10);
+// const add100 = add(100);
+// console.log(add10(10));
+// console.log(add10(5));
+// console.log(add100(5));
 
 const Counter = () => {
   let balance = 0;
