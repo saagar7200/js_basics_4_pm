@@ -65,5 +65,6 @@
 //? git hub
 //* git remote -v  -> list
 //* git remote add origin <origin_url>
+//* git remote remove origin
 
 //* git push origin <branch_name>
