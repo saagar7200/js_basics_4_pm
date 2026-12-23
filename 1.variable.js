@@ -11,8 +11,8 @@ var a = "Hello world"; // variable declaration + initialization
 a = 1234; //? re-assignment
 console.log(a); //
 
-var a = "new var"; //? re-declaration
-console.log(a); //
+// var a = "new var"; //? re-declaration
+// console.log(a); //
 
 //? let
 let b = 120;
