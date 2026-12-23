@@ -21,7 +21,7 @@
 
 //! git workflow
 
-//? working directory -> staging area  -> local repo
+//? working directory -> staging area  -> local repo -> remote repo
 // changes            ->  ready state  -> commit
 
 //* git add <file_path>
@@ -57,7 +57,13 @@
 // test          c - d - e - f <- test
 
 // main: a - b - c - g - h <- main
-//    `          |                  --> M
+//               |                   --> M
 // test          c - d - e - f <- test
 
 //* merge conflict
+
+//? git hub
+//* git remote -v  -> list
+//* git remote add origin <origin_url>
+
+//* git push origin <branch_name>
