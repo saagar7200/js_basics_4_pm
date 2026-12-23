@@ -74,3 +74,7 @@
 //? difference
 //* git log branch_a..branch_b  -> commit difference
 //* git diff branch_a..branch_b -> code diff
+
+//? pull request -> PR
+// main
+// login ->
